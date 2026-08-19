@@ -1,3 +1,5 @@
+
+
 # DPED
 This repository contains the Implementation details of the paper "DPED: Bio-inspired dual-pathway network for edge detection".<br>
 The address of the paper is at https://www.frontiersin.org/articles/10.3389/fbioe.2022.1008140/full <br>
@@ -25,7 +27,7 @@ You can run our model by following these steps:<br>
 2. prepare the dataset.
 3. Configure the environment.
 4. If Windows (Linux) system, please modify the dataset_path in Win_cfgs.yaml(Lin_cfgs.yaml).
-5. Run the "mian.py".
+5. Run the "main.py".
 
 ## Datsets
 We use the links in [RCF](https://github.com/yun-liu/rcf) Repository (really thanks for that).<br>
